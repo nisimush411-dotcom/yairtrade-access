@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "serial": 1797186497,
+ "issued": "2026-12-13T20:28:17",
+ "accounts": {},
+ "revoked": [],
+ "min_app": 0,
+ "grace_days": 14,
+ "contact": "",
+ "sig": "db0dff3f3bba554857881a74e25c2f3874087712946e1c0f59eaf63c25ffd458aa7eee5542cf21a373a379a03456da7119e6e4edc2e658f2cd271dea9ad36f04"
+}
