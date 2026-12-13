@@ -1,11 +1,16 @@
 {
  "v": 1,
- "serial": 1797186497,
- "issued": "2026-12-13T20:28:17",
- "accounts": {},
+ "serial": 1797186535,
+ "issued": "2026-12-13T20:28:55",
+ "accounts": {
+  "4e09c1652cfb09fdf08307d6867252a4": {
+   "until": null,
+   "shots": true
+  }
+ },
  "revoked": [],
  "min_app": 0,
  "grace_days": 14,
  "contact": "",
- "sig": "db0dff3f3bba554857881a74e25c2f3874087712946e1c0f59eaf63c25ffd458aa7eee5542cf21a373a379a03456da7119e6e4edc2e658f2cd271dea9ad36f04"
+ "sig": "1ee2ec54dcfcd66c770821f1a00be8798e53b9ecac86c61cdb3c35774d94ab86da771bf73c5244683b7bf6aa555b655a79669bda248baac41fe867592b7b9e0f"
 }
